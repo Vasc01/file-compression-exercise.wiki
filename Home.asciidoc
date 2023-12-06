@@ -1,0 +1,35 @@
+:sectnums:
+
+== Home
+
+Welcome to the file-compression-exercise wiki!
+
+== Project Structure
+
+[%hardbreaks]
+```
+file-compression-exercise/
+│
+├── assets/
+│   ├── 
+│   └── 
+│
+├── core/
+│   ├── __init__.py
+│   ├── 
+│   └── 
+│
+├── tests/
+│   ├── 
+│   └── 
+│
+├── sandbox/
+│   ├── 
+│   └── 
+│
+├── main.py
+│
+├── .gitignore
+├── LICENSE
+└── README.md
+```
