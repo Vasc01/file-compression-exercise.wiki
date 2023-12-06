@@ -1,0 +1,26 @@
+:sectnums:
+
+
+== Functional Requirements
+
+- at least two types of compression algorithms 
+- accept arguments such as the desired algorithm and the file or folder to be compressed. 
+- output of the program after compression must show the total compression ratio and the time needed  
+- run from the command line  
+- must be designed in a way to allow fast operations 
+
+optional
+
+- encryption services such as hashing and salting 
+- minimalistic set of automated tests (unittests)
+
+== Non-Functional Requirements
+
+- Easily expandable
+- should run on Windows
+- documentation
+* user manual 
+* api manual 
+* UML diagrams 
+* resources required to run the program 
+* simple description of the algorithms and their advantages and disadvantages in concrete situations.
