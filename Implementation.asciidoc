@@ -1,0 +1,9 @@
+:sectnums:
+
+== Implemented Requirements and Additional Features
+
+== Development Steps and Notes
+
+=== `06-12-2023`
+
+- First developments on a multilayer architecture
