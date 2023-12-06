@@ -7,3 +7,6 @@
 === `06-12-2023`
 
 - First developments on a multilayer architecture
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-06%20project%20UML.png[1]
+
