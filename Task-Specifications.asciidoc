@@ -7,8 +7,7 @@
 - At least two types of compression algorithms 
 - Accept arguments such as the desired algorithm and the file or folder to be compressed
 - Output of the program after compression must show the total compression ratio and the time needed  
-- Run from the command line  
-- Must be designed in a way to allow fast operations 
+- Run from the command line   
 
 *Optional:*
 
@@ -19,6 +18,7 @@
 
 - Easily expandable
 - Should run on Windows
+- Must be designed in a way to allow fast compression (e.g. 100MB in 10 sec)
 - Documentation
 * User manual 
 * API manual 
