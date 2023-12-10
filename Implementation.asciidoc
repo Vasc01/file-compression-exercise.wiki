@@ -10,3 +10,15 @@
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-06%20project%20UML.png[1]
 
+=== `12-12-2023`
+
+- CLI added
+- Classes for additional features created
+- Prototype Corresponding to the UML class diagram is available. To run it follow the instructions:
+
+* install fire cli module
+* correct file path in file_handler.py for your pc
+* run from the terminal with "python main.py compress lzw path"
+
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-12%20project%20UML.png[1]
