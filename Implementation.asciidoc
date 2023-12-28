@@ -30,3 +30,25 @@ UML class diagram update:
 - Core class Algrithm renamed -> Compression
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-12%20project%20UML_2.png[1]
+
+=== `21-12-2023`
+
+LZW Compression produces larger files than the input. Use of integer codepoints only as output.
+
+=== `22-12-2023`
+
+LZW Compression improved. Integer codepoints are saved with variable bit lengths.
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-22%20lzw%20compression.png[1]
+
+=== `27-12-2023`
+
+LZW Compression improved. Restart of codebook. Simpler images compress as well.
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-27%20lzw%20compression.png[1]
+
+== Resources
+
+- https://www.dspguide.com/graphics/F_27_7.gif[LZW Compression logic]
+- https://stackoverflow.com/questions/6834388/basic-lzw-compression-help-in-python[Simple LZW implementation]
+- https://github.com/joeatwork/python-lzw/tree/master[Complex LZW implementation]
