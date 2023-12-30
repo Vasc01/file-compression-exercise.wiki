@@ -47,8 +47,22 @@ LZW Compression improved. Restart of codebook. Simpler images compress as well.
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-27%20lzw%20compression.png[1]
 
+=== `27-12-2023`
+
+Creation of Huffman binary tree and creation of codebook from the tree successful.
+Code accepts text data for now.
+Implementation is tested and performs as expected.
+
 == Resources
+
+LZW:
 
 - https://www.dspguide.com/graphics/F_27_7.gif[LZW Compression logic]
 - https://stackoverflow.com/questions/6834388/basic-lzw-compression-help-in-python[Simple LZW implementation]
 - https://github.com/joeatwork/python-lzw/tree/master[Complex LZW implementation]
+
+Huffman:
+
+- https://www.youtube.com/watch?v=_Kl3TtBXxq8[Huffman video tutorial 1]
+- https://www.youtube.com/watch?v=JCOph23TQTY[Huffman video tutorial 2]
+- https://github.com/bhrigu123/huffman-coding/blob/master/huffman.py[Huffman example code]
