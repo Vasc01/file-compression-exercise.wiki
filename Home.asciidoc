@@ -3,7 +3,7 @@
 == Home
 
 Welcome to the file-compression-exercise wiki!
-This exercise project contains two compression algorithms. Their implementation is strongly influenced by other developers mentioned in the _References_ section.
+This exercise project contains two compression algorithms. Their implementation is strongly influenced by other developers mentioned in the _Resources_ section of the _Implementation_ page.
 
 == Project Structure
 
