@@ -53,6 +53,15 @@ Creation of Huffman binary tree and creation of codebook from the tree successfu
 Code accepts text data for now.
 Implementation is tested and performs as expected.
 
+=== `08-01-2024`
+
+Addition of two helper classes:
+
+- BinaryTree
+- Node
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2024-01-08%20project%20UML.png[1]
+
 == Resources
 
 LZW:
