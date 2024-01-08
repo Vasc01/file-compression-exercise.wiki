@@ -58,8 +58,10 @@ Implementation is tested and performs as expected.
 LZW:
 
 - https://www.dspguide.com/graphics/F_27_7.gif[LZW Compression logic]
+- https://www.embedded.com/lossless-data-compression-for-embedded-systems/[Lossless Data Compression for Embedded Systems]
 - https://stackoverflow.com/questions/6834388/basic-lzw-compression-help-in-python[Simple LZW implementation]
 - https://github.com/joeatwork/python-lzw/tree/master[Complex LZW implementation]
+- https://scicoding.com/harnessing-bitpacking-power-efficient-storage-of-integer-ranges-in-python/[Bitpacking]
 
 Huffman:
 
