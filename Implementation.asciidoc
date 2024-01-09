@@ -77,3 +77,7 @@ Huffman:
 - https://www.youtube.com/watch?v=_Kl3TtBXxq8[Huffman video tutorial 1]
 - https://www.youtube.com/watch?v=JCOph23TQTY[Huffman video tutorial 2]
 - https://github.com/bhrigu123/huffman-coding/blob/master/huffman.py[Huffman example code]
+
+Others:
+
+- https://github.com/google/python-fire[Python Fire CLI]
