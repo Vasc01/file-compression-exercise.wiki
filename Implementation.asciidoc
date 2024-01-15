@@ -4,13 +4,13 @@
 
 == Development Steps and Notes
 
-`06-12-2023`
+===`06-12-2023`
 
 - First developments on a multilayer architecture
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-06%20project%20UML.png[1]
 
-`11-12-2023`
+===`11-12-2023`
 
 - CLI added
 - Classes for additional features created
@@ -22,7 +22,7 @@ image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-12%20project%20UML.png[1]
 
-`12-12-2023`
+===`12-12-2023`
 
 UML class diagram update:
 
@@ -31,29 +31,29 @@ UML class diagram update:
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-12%20project%20UML_2.png[1]
 
-`21-12-2023`
+===`21-12-2023`
 
 LZW Compression produces larger files than the input. Use of integer codepoints only as output.
 
-`22-12-2023`
+===`22-12-2023`
 
 LZW Compression improved. Integer codepoints are saved with variable bit lengths.
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-22%20lzw%20compression.png[1]
 
-`27-12-2023`
+===`27-12-2023`
 
 LZW Compression improved. Restart of codebook. Simpler images compress as well.
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2023-12-27%20lzw%20compression.png[1]
 
-`27-12-2023`
+===`27-12-2023`
 
 Creation of Huffman binary tree and creation of codebook from the tree successful.
 Code accepts text data for now.
 Implementation is tested and performs as expected.
 
-`08-01-2024`
+===`08-01-2024`
 
 Addition of two helper classes:
 
