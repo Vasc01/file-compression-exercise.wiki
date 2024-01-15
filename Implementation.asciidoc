@@ -62,6 +62,12 @@ Addition of two helper classes:
 
 image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2024-01-08%20project%20UML.png[1]
 
+=== `15-01-2024`
+
+Development of the frontend capabilities in the classes Application and RichOutput.
+
+image::https://github.com/Vasc01/file-compression-exercise/blob/main/assets/2024-01-15%20project%20UML%20.png[1]
+
 == Resources
 
 LZW:
